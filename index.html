@@ -1,11 +1,105 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>Laboratorio virtual: prueba piloto</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laboratorio Virtual</title>
+  <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-<h1>Laboratorio virtual: prueba piloto</h1>
-<p>Página estática de prueba para comparar entornos de despliegue.</p>
+  <header id="inicio">
+    <p class="marca">UPSE · Tecnologías de la Información</p>
+    <h1>Laboratorio <span>Virtual</span></h1>
+    <p>Entorno basado en virtualización para simular, observar y analizar el comportamiento de un sistema.</p>
+  </header>
+
+  <section class="modulo" id="simulador">
+    <div class="panel">
+      <span class="num">Módulo 01</span>
+      <h2>Simulador de señales</h2>
+      <p>Reproducción de señales históricas como un flujo de datos en tiempo real.</p>
+      <h3>Funciones propuestas</h3>
+      <ul><li>Carga de datos históricos</li><li>Reproducción como flujo continuo</li><li>Control de inicio, pausa y velocidad</li></ul>
+      <p class="estado">En definición</p>
+      <a class="boton" href="#inicio">← Volver al inicio</a>
+    </div>
+  </section>
+  <section class="modulo" id="condiciones">
+    <div class="panel">
+      <span class="num">Módulo 02</span>
+      <h2>Condiciones operativas</h2>
+      <p>Estados de funcionamiento que se representarán en el laboratorio.</p>
+      <h3>Funciones propuestas</h3>
+      <ul><li>Definición de escenarios</li><li>Parámetros de operación</li><li>Comparación entre estados</li></ul>
+      <p class="estado">En definición</p>
+      <a class="boton" href="#inicio">← Volver al inicio</a>
+    </div>
+  </section>
+  <section class="modulo" id="fallas">
+    <div class="panel">
+      <span class="num">Módulo 03</span>
+      <h2>Fallas</h2>
+      <p>Escenarios de falla dentro de un entorno aislado y controlado.</p>
+      <h3>Funciones propuestas</h3>
+      <ul><li>Tipos de falla por definir</li><li>Activación de escenarios</li><li>Registro de eventos</li></ul>
+      <p class="estado">En definición</p>
+      <a class="boton" href="#inicio">← Volver al inicio</a>
+    </div>
+  </section>
+  <section class="modulo" id="monitoreo">
+    <div class="panel">
+      <span class="num">Módulo 04</span>
+      <h2>Monitoreo</h2>
+      <p>Observación del comportamiento del laboratorio y de sus datos.</p>
+      <h3>Funciones propuestas</h3>
+      <ul><li>Estado de las máquinas virtuales</li><li>Seguimiento del flujo de datos</li><li>Alertas</li></ul>
+      <p class="estado">En definición</p>
+      <a class="boton" href="#inicio">← Volver al inicio</a>
+    </div>
+  </section>
+  <section class="modulo" id="resultados">
+    <div class="panel">
+      <span class="num">Módulo 05</span>
+      <h2>Resultados</h2>
+      <p>Registro y presentación de lo observado en cada prueba.</p>
+      <h3>Funciones propuestas</h3>
+      <ul><li>Historial de pruebas</li><li>Tablas y gráficas</li><li>Conclusiones</li></ul>
+      <p class="estado">En definición</p>
+      <a class="boton" href="#inicio">← Volver al inicio</a>
+    </div>
+  </section>
+  <main>
+      <article class="tarjeta">
+        <div class="fila"><span class="icono" aria-hidden="true">〰</span><span class="num">Módulo 01</span></div>
+        <h2>Simulador de señales</h2>
+        <p>Reproducción de señales históricas como un flujo de datos en tiempo real.</p>
+        <a class="boton" href="#simulador">Ir al módulo →</a>
+      </article>
+      <article class="tarjeta">
+        <div class="fila"><span class="icono" aria-hidden="true">⚙</span><span class="num">Módulo 02</span></div>
+        <h2>Condiciones operativas</h2>
+        <p>Estados de funcionamiento que se representarán en el laboratorio.</p>
+        <a class="boton" href="#condiciones">Ir al módulo →</a>
+      </article>
+      <article class="tarjeta">
+        <div class="fila"><span class="icono" aria-hidden="true">⚠</span><span class="num">Módulo 03</span></div>
+        <h2>Fallas</h2>
+        <p>Escenarios de falla dentro de un entorno aislado y controlado.</p>
+        <a class="boton" href="#fallas">Ir al módulo →</a>
+      </article>
+      <article class="tarjeta">
+        <div class="fila"><span class="icono" aria-hidden="true">◉</span><span class="num">Módulo 04</span></div>
+        <h2>Monitoreo</h2>
+        <p>Observación del comportamiento del laboratorio y de sus datos.</p>
+        <a class="boton" href="#monitoreo">Ir al módulo →</a>
+      </article>
+      <article class="tarjeta">
+        <div class="fila"><span class="icono" aria-hidden="true">▤</span><span class="num">Módulo 05</span></div>
+        <h2>Resultados</h2>
+        <p>Registro y presentación de lo observado en cada prueba.</p>
+        <a class="boton" href="#resultados">Ir al módulo →</a>
+      </article>
+  </main>
+  <footer>Erick Orrala · Propuesta inicial de tesis</footer>
 </body>
 </html>
